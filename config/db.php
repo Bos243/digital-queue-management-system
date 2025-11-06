@@ -1,10 +1,7 @@
 <?php
-$host = "localhost";
-$user = "root";
-$pass = "";
-$dbname = "dqms_db";
+require_once 'config.php';
 
-$conn = new mysqli($host, $user, $pass, $dbname);
+$conn = new mysqli(DB_HOST, DB_USER, DB_PASS, DB_NAME);
 
 if ($conn->connect_error) {
     die("Connection failed: " . $conn->connect_error);
